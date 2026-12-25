@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://ovanite.github.io/ramp-launcher.github.io/sitemap.xml
