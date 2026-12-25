@@ -1,0 +1,217 @@
+{
+  "spiel": "slideshot",
+  "version": "0.3.3",
+  "groesse": 1303338783,
+  "dateien": [
+    {
+      "pfad": "NOTICES.txt",
+      "groesse": 111,
+      "sha": "BA49AE5586F817B36A2772269F71F899CB1F54B5F2720FAD951319EDD5E140B8"
+    },
+    {
+      "pfad": "Slideshot.exe",
+      "groesse": 200192,
+      "sha": "562D4FF92E52CABB98DCA247E7D31A45A3F1CB377B162E61D4703180ED0B85E6"
+    },
+    {
+      "pfad": "Engine\\Config\\StagedBuild_Slideshot.ini",
+      "groesse": 3,
+      "sha": "F1945CD6C19E56B3C1C78943EF5EC18116907A4CA1EFC40A57D48AB1DB7ADFC5"
+    },
+    {
+      "pfad": "Engine\\Content\\Renderer\\TessellationTable.bin",
+      "groesse": 259568,
+      "sha": "EDC4F3B628A139C5E185BBAECA661C95C1F427368D3B92892C5CFF36C56DD941"
+    },
+    {
+      "pfad": "Slideshot\\Binaries\\Win64\\Slideshot-Win64-Shipping.exe",
+      "groesse": 167087616,
+      "sha": "59BFCF0AC4A729D82E7B3D89026545394189F9F4DEE359329A0DC7D392BDAEAF"
+    },
+    {
+      "pfad": "Slideshot\\Binaries\\Win64\\tbb12.dll",
+      "groesse": 342456,
+      "sha": "C489B6BD4DD2BE18D4F8778E3F86CAA7672EC8A206C9A54228B3BB60E2923F76"
+    },
+    {
+      "pfad": "Slideshot\\Binaries\\Win64\\tbbmalloc.dll",
+      "groesse": 117176,
+      "sha": "ACA208101BBA1E440E6FAE6580EEDD45508EC405C9674063BAF7CA23D29316BD"
+    },
+    {
+      "pfad": "Slideshot\\Content\\Paks\\global.ucas",
+      "groesse": 3210496,
+      "sha": "75E21EFCCF194BB374F330F7DE658E426AA4F49FC500DCB7ADF8FF287A960D98"
+    },
+    {
+      "pfad": "Slideshot\\Content\\Paks\\global.utoc",
+      "groesse": 782,
+      "sha": "CFDC835E1CCD42457C6C9E13D20198C75BDB8AD65496C82E6BFF83E89FC1E464"
+    },
+    {
+      "pfad": "Slideshot\\Content\\Paks\\Slideshot-Windows.pak",
+      "groesse": 11265503,
+      "sha": "5CF1DB4F7BD2242F7A3007296384B8778ECC4FA6FE106B60C435B13A1F5DD1C8"
+    },
+    {
+      "pfad": "Slideshot\\Content\\Paks\\Slideshot-Windows.ucas",
+      "groesse": 947474416,
+      "sha": "3B866D17D5C7FBF2E669FA161460D7FE56A32C03BD535DE4DA8C878FC69BC9F9"
+    },
+    {
+      "pfad": "Slideshot\\Content\\Paks\\Slideshot-Windows.utoc",
+      "groesse": 679437,
+      "sha": "8DFA3A3C51433DBBDBA96B4EB7CA08D2D51F1FA3174E09961C578C0AC6FFF89F"
+    },
+    {
+      "pfad": "Engine\\Binaries\\ThirdParty\\DbgHelp\\dbghelp.dll",
+      "groesse": 2232688,
+      "sha": "441A7CCEE2F854352366E783FCB79FE895D09AD4C577689319E1A664F296C4A3"
+    },
+    {
+      "pfad": "Engine\\Content\\Slate\\Cursor\\invisible.cur",
+      "groesse": 326,
+      "sha": "FEF3980FA567E9C45D5D8DCAA432A2C1A3F3BB17FE67D7AB198164F56C142AA1"
+    },
+    {
+      "pfad": "Slideshot\\Content\\Daten\\Karte\\boden.bin",
+      "groesse": 2566404,
+      "sha": "0131C25452BFFC5CDAD5F5ED40C58A445B36CD149B1C2534732602517A9A038D"
+    },
+    {
+      "pfad": "Slideshot\\Content\\Daten\\Karte\\boden2.bin",
+      "groesse": 10252804,
+      "sha": "23ED005106CB7CFD7A6A994893E28BDAD9800FEAECC19AEC9485C352FF16981D"
+    },
+    {
+      "pfad": "Slideshot\\Content\\Daten\\Karte\\hoehe.bin",
+      "groesse": 2566404,
+      "sha": "40E4AB2FF969A25BBAE399E75FA6F323607F5CDA251EFA55592F343736A7ED88"
+    },
+    {
+      "pfad": "Slideshot\\Content\\Daten\\Karte\\hoehe2.bin",
+      "groesse": 10252804,
+      "sha": "01CB3EF4106193D13D4E824C7E8C0AECF56B74E7FFBC0EB4ED5CC077A1442F72"
+    },
+    {
+      "pfad": "Slideshot\\Content\\Daten\\Karte\\insel.json",
+      "groesse": 79861,
+      "sha": "EDCCD8FADDDA49932832A534E577770E229A770D58535F60D221B8F7413E618F"
+    },
+    {
+      "pfad": "Slideshot\\Content\\Daten\\Karte\\insel2.json",
+      "groesse": 446813,
+      "sha": "7C3E747FDC445523E74B4955E7D857A6B6CF4007CD771A3E1402E49606CED8FB"
+    },
+    {
+      "pfad": "Slideshot\\Content\\Daten\\Schrift\\Fett.ttf",
+      "groesse": 105244,
+      "sha": "19E55116FF48BD2806071215DEF21E7BF09F1B8BEA177AFCD5FA6CC23DDC52CE"
+    },
+    {
+      "pfad": "Slideshot\\Content\\Daten\\Schrift\\Text.ttf",
+      "groesse": 103936,
+      "sha": "47C6925AAB25D40DC20D60BDB062BA5FC319A03A200F179F7EA9C23281FF4EB4"
+    },
+    {
+      "pfad": "Slideshot\\Content\\Daten\\Schrift\\Titel.ttf",
+      "groesse": 17860,
+      "sha": "59C7D0590E10C8E55DEA8F385AC2772FC82E668C3EB68BF6BBA83729437EB4CA"
+    },
+    {
+      "pfad": "Slideshot\\Content\\Daten\\Waffen\\falke.json",
+      "groesse": 490,
+      "sha": "F630F1AEEE919A130AE341830607AA677870D642E602916A513FB1345F4C8016"
+    },
+    {
+      "pfad": "Slideshot\\Content\\Daten\\Waffen\\fernblick.json",
+      "groesse": 518,
+      "sha": "8E3F287A302CEC4BC7F8A833D8FA48C6943EC445AACE36B8F6A2F71BF17586CD"
+    },
+    {
+      "pfad": "Slideshot\\Content\\Daten\\Waffen\\hacke.json",
+      "groesse": 312,
+      "sha": "E53402E9EBC64B50A719377877BF1275E6DDAEF613F40150D3E992C34C4FCA66"
+    },
+    {
+      "pfad": "Slideshot\\Content\\Daten\\Waffen\\hornisse.json",
+      "groesse": 479,
+      "sha": "C1D944FABA2CC49F32D7606491E1242120D0F30D83F618AF0A82CAD6372837A3"
+    },
+    {
+      "pfad": "Slideshot\\Content\\Daten\\Waffen\\ramme.json",
+      "groesse": 517,
+      "sha": "DB31C3E3DAC04A13676B52296C8183DEF2EE41A9AC9E81CB6047F5C2310546EB"
+    },
+    {
+      "pfad": "Slideshot\\Content\\Daten\\Waffen\\rekrut.json",
+      "groesse": 247,
+      "sha": "FBF77E8E3F8018113EA5C9231A9C8FE05636D093832D7D62FA462D72CFFC03A9"
+    },
+    {
+      "pfad": "Slideshot\\Binaries\\Win64\\D3D12\\x64\\D3D12Core.dll",
+      "groesse": 4831768,
+      "sha": "F0CBDBA3043BC30E2A17DFD7D6C05E61C9C4098EB1D5EE8CCD2AB3F4696E8E20"
+    },
+    {
+      "pfad": "Slideshot\\Binaries\\Win64\\D3D12\\x64\\d3d12SDKLayers.dll",
+      "groesse": 4943344,
+      "sha": "180A630861DC88D26DB517DA787009EDF75E4C83309B819814B84B86F8DB36C1"
+    },
+    {
+      "pfad": "Slideshot\\Binaries\\Win64\\DML\\x64\\DirectML.dll",
+      "groesse": 18538488,
+      "sha": "4E357E48C3FB00E5AC868F2B33BA5576873C013349E2CC1D7A9BE0071253AC62"
+    },
+    {
+      "pfad": "Engine\\Binaries\\ThirdParty\\MsQuic\\v220\\win64\\msquic.dll",
+      "groesse": 2547080,
+      "sha": "27C231D80310EA9005A6B0C17054F28887272723477E7292A7F9D63B6D1579EE"
+    },
+    {
+      "pfad": "Engine\\Binaries\\ThirdParty\\NVIDIA\\NVaftermath\\Win64\\GFSDK_Aftermath_Lib.x64.dll",
+      "groesse": 5799016,
+      "sha": "CE49BE4194706417CCDC57833AEC478FAA1E08646157688C879FE616D43ABD65"
+    },
+    {
+      "pfad": "Engine\\Binaries\\ThirdParty\\Ogg\\Win64\\VS2015\\libogg_64.dll",
+      "groesse": 59832,
+      "sha": "C719A5F165E4AFE29E92A7EEE9762C2E9F301A177885AB1AB8D2C7F57D4A86BF"
+    },
+    {
+      "pfad": "Engine\\Binaries\\ThirdParty\\Vorbis\\Win64\\VS2015\\libvorbisfile_64.dll",
+      "groesse": 48568,
+      "sha": "6D0E4395BC4D0EF501C3F7F7B4E63FA0CF2AB2CA80328560B7CB10E6D5A171CF"
+    },
+    {
+      "pfad": "Engine\\Binaries\\ThirdParty\\Vorbis\\Win64\\VS2015\\libvorbis_64.dll",
+      "groesse": 1724856,
+      "sha": "B8A3E31A6C2D401809BAE7AA0FD29F49C2114EECCFBA4DC5C7AC8EDDBD4B7A98"
+    },
+    {
+      "pfad": "Engine\\Binaries\\ThirdParty\\Windows\\XAudio2_9\\x64\\xaudio2_9redist.dll",
+      "groesse": 858152,
+      "sha": "E6AE545B31A5453F1B1002D434CC802A6088CF05C5FAA414D7EBE00264161506"
+    },
+    {
+      "pfad": "Engine\\Plugins\\Marketplace\\FSR\\Binaries\\Win64\\amd_fidelityfx_framegeneration_dx12.dll",
+      "groesse": 29679376,
+      "sha": "E6843252F58B0341A0D80F6A20BC0D840643EE95BC48C22CAC08745344577BB6"
+    },
+    {
+      "pfad": "Engine\\Plugins\\Marketplace\\FSR\\Binaries\\Win64\\amd_fidelityfx_loader_dx12.dll",
+      "groesse": 39184,
+      "sha": "E2191D3C0828BE45EB8AFFD4E3EC0378F2293ADC345B772A7170EDCF3B021ECB"
+    },
+    {
+      "pfad": "Engine\\Plugins\\Marketplace\\FSR\\Binaries\\Win64\\amd_fidelityfx_upscaler_dx12.dll",
+      "groesse": 57664272,
+      "sha": "AAD4FCCCCB29084A655F9A4F9F613BD22C8C03FB4A0F8840148CC6543B4CCACE"
+    },
+    {
+      "pfad": "Engine\\Plugins\\NNE\\NNERuntimeORT\\Binaries\\ThirdParty\\Onnxruntime\\Win64\\onnxruntime.dll",
+      "groesse": 17339384,
+      "sha": "EACC4D935137D67AB0CC1B896472D1DE551DFC6545ED9AD74AB842400272E036"
+    }
+  ]
+}

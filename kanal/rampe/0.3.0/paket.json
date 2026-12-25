@@ -1,0 +1,12 @@
+{
+  "spiel": "rampe",
+  "version": "0.3.0",
+  "groesse": 3076608,
+  "dateien": [
+    {
+      "pfad": "RAMPE.exe",
+      "groesse": 3076608,
+      "sha": "69B4F82412A44CC28B4A32D0E27393AA581D0A46A1ED3CF366B1007579D829DB"
+    }
+  ]
+}

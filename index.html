@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'self'; script-src 'self'; font-src 'self'; connect-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<title>RAMPE Launcher</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="RAMPE ist der Launcher für SLIDESHOT und NEXUS OVERDRIVE. Installieren, spielen, und Updates kommen von selbst.">
+<meta name="theme-color" content="#ffcb1f">
+<link rel="canonical" href="https://ramp-launcher.github.io/">
+<meta property="og:title" content="RAMPE Launcher">
+<meta property="og:description" content="Der Launcher für SLIDESHOT und NEXUS OVERDRIVE.">
+<meta property="og:image" content="https://ramp-launcher.github.io/bilder/teilen.jpg">
+<meta property="og:url" content="https://ramp-launcher.github.io/">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.ico" sizes="any"><link rel="apple-touch-icon" href="bilder/rampe.png">
+<link rel="preload" href="schrift/titel.woff" as="font" type="font/woff" crossorigin>
+<link rel="stylesheet" href="stil.css">
+<script src="seite.js" defer></script>
+</head>
+<body>
+<a class="sprung" href="#inhalt">Zum Inhalt</a>
+<header>
+  <a class="marke" href="#" aria-label="RAMPE, nach oben"><svg viewBox="0 0 64 46" aria-hidden="true"><path d="M0 34 64 0v20H35zM0 39l37-13h27v20H0z"/></svg></a>
+  <nav aria-label="Hauptmenü"><a href="#launcher">Launcher</a><a href="#spiele">Spiele</a><a href="#updates">Updates</a><a href="#sicherheit">Sicherheit</a></nav>
+  <a class="knopf klein" href="#download">Download</a>
+</header>
+<main id="inhalt">
+
+<section class="held">
+  <picture><source media="(max-width:860px)" srcset="bilder/team-klein.webp"><img src="bilder/team.webp" width="1920" height="1080" alt="Vier Figuren aus SLIDESHOT laufen mit Spitzhacken durch hohes Gras" fetchpriority="high"></picture>
+  <div class="worte">
+    <h1>RAMPE</h1>
+    <p>Der Launcher für SLIDESHOT und NEXUS OVERDRIVE. Einmal installieren, dann kommen Spiele und Updates von selbst.</p>
+    <a class="knopf" href="#download">Zum Download</a>
+  </div>
+</section>
+
+<section class="band dunkel" id="launcher">
+  <div class="kopf"><h2>Bibliothek, Downloads und Updates in einem Fenster</h2></div>
+  <div class="reiter" role="tablist" aria-label="Ansichten des Launchers"></div>
+  <figure id="ansicht" role="tabpanel" aria-labelledby="r0" tabindex="0"><img src="bilder/fenster-start.webp" width="1464" height="892" alt="Startseite von RAMPE mit SLIDESHOT und Neuigkeiten"><figcaption>Neuigkeiten aus deinen Spielen, und mit einem Klick geht es dort weiter, wo du aufgehört hast.</figcaption></figure>
+</section>
+
+<section class="spiele" id="spiele" aria-label="Spiele">
+  <article>
+    <img src="bilder/insel.webp" width="1600" height="900" loading="lazy" alt="Zwei Figuren springen kopfüber über den Häusern der Insel ab">
+    <div><h2>SLIDESHOT</h2>
+    <p>40 springen ab, einer rutscht durchs Ziel. Bauen, rutschen und treffen auf einer Insel, die immer kleiner wird.</p>
+    <ul><li>Battle Royale, ohne Bauen und Reload</li><li>Solo, Duos, Trios und Squads</li><li>18 Ränge, eigener Rang je Modus</li></ul></div>
+  </article>
+  <article>
+    <img src="bilder/rennen.webp" width="1600" height="770" loading="lazy" alt="Sechs bunte Rennwagen auf der Küstenstraße, dahinter ein rot-weißer Leuchtturm">
+    <div><h2>NEXUS OVERDRIVE</h2>
+    <p>Straßenrennen mit Drift und Nitro an der Palmenküste. Sechs Wagen und genug Nitro für den letzten Platz vor dem Ziel.</p>
+    <ul><li>Karriere und freies Rennen</li><li>Garage</li><li>Fahrlabor zum Ausprobieren</li></ul></div>
+  </article>
+</section>
+
+<section class="band hell" id="updates">
+  <div class="woche">
+    <div><h2>Jeden Freitag um 18 Uhr</h2><p>Fehlerbehebungen und Neues sammeln sich über die Woche und kommen zusammen. Wenn etwas dringend ist, kommt es sofort.</p></div>
+    <ol class="tage" aria-label="Die Update-Woche"><li>Sa</li><li>So</li><li>Mo</li><li>Di</li><li>Mi</li><li>Do</li><li class="an"><b>Fr</b><span>18:00</span></li></ol>
+  </div>
+  <div class="drei">
+    <div><h3>Nur was sich geändert hat</h3><p>RAMPE vergleicht jede Datei und lädt nur die neuen. Der Rest bleibt, wie er ist.</p></div>
+    <div><h3>Ersetzt statt gestapelt</h3><p>Neue Dateien kommen an die Stelle der alten. Alte Fassungen bleiben nicht liegen.</p></div>
+    <div><h3>Pause, wann du willst</h3><p>Downloads lassen sich anhalten und im Tempo begrenzen, damit das Internet für alle reicht.</p></div>
+  </div>
+</section>
+
+<section class="band dunkel schutz" id="sicherheit">
+  <h2>Dein Konto bleibt auf deinem PC</h2>
+  <dl>
+    <div><dt>Passwort</dt><dd>Es verlässt deinen PC nicht. Gespeichert wird nur ein Prüfwert, aus dem sich das Passwort nicht zurückrechnen lässt.</dd></div>
+    <div><dt>Zweiter Schritt</dt><dd>Auf Wunsch fragt RAMPE beim Anmelden nach einem Code aus deiner Authenticator-App. Für den Notfall gibt es acht Ersatzcodes.</dd></div>
+    <div><dt>Unterschriebene Updates</dt><dd>Jede Update-Liste trägt eine digitale Unterschrift, jede Datei eine Prüfsumme. Passt etwas nicht, wird nichts installiert.</dd></div>
+    <div><dt>Diese Website</dt><dd>Keine Cookies, keine Werbung, keine Statistik und nichts, was von anderen Seiten nachgeladen wird.</dd></div>
+  </dl>
+</section>
+
+<section class="band laden" id="download">
+  <div><h2>RAMPE für Windows</h2>
+    <div id="stand" aria-live="polite"><span class="knopf aus">Der Installer kommt bald</span><p>Sobald er fertig ist, liegt er genau hier.</p></div></div>
+  <table>
+    <caption>Das braucht dein PC</caption>
+    <tbody>
+    <tr><th scope="row">RAMPE</th><td>Windows 10 oder 11, 64 Bit</td></tr>
+    <tr><th scope="row">SLIDESHOT</th><td>Windows 10 oder 11, 64 Bit<br>6 Kerne und 16 GB Arbeitsspeicher<br>Grafikkarte mit DirectX 12 und 8 GB, getestet mit RTX 3050<br>2 GB freier Speicherplatz</td></tr>
+    </tbody>
+  </table>
+</section>
+</main>
+<footer>
+  <svg viewBox="0 0 64 46" aria-hidden="true"><path d="M0 34 64 0v20H35zM0 39l37-13h27v20H0z"/></svg>
+  <nav aria-label="Fußzeile"><a href="#launcher">Launcher</a><a href="#spiele">Spiele</a><a href="#updates">Updates</a><a href="#sicherheit">Sicherheit</a><a href="#download">Download</a></nav>
+  <p>SLIDESHOT und NEXUS OVERDRIVE sind eigene Spiele. RAMPE gehört zu keinem anderen Launcher oder Hersteller.</p>
+</footer>
+</body>
+</html>

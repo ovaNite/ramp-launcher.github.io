@@ -1,0 +1,52 @@
+@font-face { font-family: Block; src: url(schrift/titel.woff) format("woff"); font-display: swap }
+:root { --gelb: #ffcb1f; --tinte: #14130f; --nacht: #0d0d0f; --hell: #f5f4f1; --rand: max(5vw, 18px); --innen: max(var(--rand), calc((100vw - 1320px) / 2)); color-scheme: light }
+* { box-sizing: border-box; margin: 0; min-width: 0 }
+html { scroll-behavior: smooth; scroll-padding-top: 76px; background: var(--nacht) }
+body { background: var(--gelb); color: var(--tinte); font: 17px/1.55 "Segoe UI Variable Text", "Segoe UI", system-ui, -apple-system, Roboto, sans-serif; overflow-x: clip; -webkit-font-smoothing: antialiased }
+h1, h2 { font: 400 1em/.95 Block, Impact, "Arial Narrow", sans-serif; text-transform: uppercase; text-wrap: balance }
+h2 { font-size: clamp(38px, 5vw, 68px) } h3 { font-size: 20px; line-height: 1.25; font-weight: 650 }
+p { max-width: 58ch; text-wrap: pretty } img { display: block; max-width: 100%; height: auto } a { color: inherit }
+:focus-visible { outline: 3px solid currentColor; outline-offset: 4px; border-radius: 6px }
+.sprung { position: fixed; left: 12px; top: -80px; z-index: 20; background: var(--nacht); color: #fff; padding: 12px 18px; border-radius: 8px } .sprung:focus { top: 12px }
+.band { padding: clamp(64px, 8vw, 120px) var(--innen) }
+.knopf { display: inline-flex; align-items: center; justify-content: center; min-height: 58px; padding: 0 30px; border-radius: 12px; background: var(--tinte); color: #fff; font-size: 18px; font-weight: 650; text-decoration: none; transition: transform .16s cubic-bezier(.2,.75,.25,1), background .16s }
+.knopf:hover { background: #33302a } .knopf:active { transform: scale(.975) } .knopf.klein { min-height: 44px; padding: 0 20px; font-size: 16px; border-radius: 10px } .knopf.aus { background: transparent; color: var(--tinte); box-shadow: inset 0 0 0 2px var(--tinte) }
+
+header { position: sticky; top: 0; z-index: 10; height: 72px; margin-bottom: -72px; padding: 0 var(--rand); display: flex; align-items: center; gap: 36px; transition: background .2s }
+header.fest { background: var(--gelb) } .marke svg { width: 50px; height: 36px; display: block } header nav { display: flex; gap: 6px; margin-right: auto } header nav a { padding: 11px 13px; border-radius: 9px; text-decoration: none; font-weight: 600; font-size: 16px } header nav a:hover { background: rgba(20,19,15,.1) }
+
+.held { position: relative; height: max(640px, min(100svh, 980px, 68vw)); overflow: hidden }
+.held picture { position: absolute; inset: 0; clip-path: polygon(36.5% 66.3%, 100% 13%, 100% 100%, 30.5% 100%); animation: rampe .9s cubic-bezier(.2,.75,.25,1) }
+.held img { position: absolute; left: -20%; top: 12%; width: max(150%, 1330px); max-width: none; height: auto }
+@keyframes rampe { from { clip-path: polygon(30.5% 100%, 100% 100%, 100% 100%, 30.5% 100%) } }
+.worte { position: relative; padding: clamp(92px, 14svh, 150px) var(--rand) 0 } .worte h1 { font-size: clamp(110px, min(17vw, 31svh), 290px); line-height: .84; margin-left: -.03em }
+.worte p { font-size: clamp(18px, 1.5vw, 22px); line-height: 1.45; max-width: min(27em, 38vw); margin: 22px 0 24px; font-weight: 500 }
+
+.dunkel { background: var(--nacht); color: var(--hell) } .kopf h2 { max-width: 15em }
+.reiter { display: flex; flex-wrap: wrap; gap: 8px; margin: 34px 0 22px } .reiter button { font: inherit; font-weight: 600; color: #b7b4ad; background: none; border: 0; min-height: 46px; padding: 0 18px; border-radius: 10px; cursor: pointer } .reiter button:hover { color: #fff; background: rgba(255,255,255,.08) } .reiter [aria-selected=true], .reiter [aria-selected=true]:hover { background: var(--gelb); color: var(--tinte) }
+figure img { width: 100%; border-radius: 12px; box-shadow: 0 0 0 1px rgba(255,255,255,.14) } figcaption { margin-top: 18px; font-size: 19px; color: #cfccc5; max-width: 60ch; min-height: 3.1em }
+
+.spiele { background: var(--nacht); color: #fff } .spiele article { position: relative; display: grid; align-items: end; min-height: min(760px, 92svh); isolation: isolate } .spiele article + article { margin-top: 10px }
+.spiele img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; z-index: -2 } .spiele article::before { content: ""; position: absolute; inset: 0; z-index: -1; background: linear-gradient(to top, rgba(9,9,10,.9), rgba(9,9,10,.6) 32%, rgba(9,9,10,0) 68%) }
+.spiele div { padding: 0 var(--innen) clamp(36px, 5vw, 64px); display: grid; grid-template-columns: minmax(0,1.25fr) minmax(0,1fr); column-gap: 48px; align-items: end } .spiele h2 { grid-column: 1 / -1; font-size: clamp(50px, 9vw, 132px); margin-bottom: 18px } .spiele p { font-size: 20px; line-height: 1.45; max-width: 34em } .spiele ul { list-style: none; padding: 0; font-weight: 600 } .spiele li { padding: 7px 0 } .spiele li + li { border-top: 1px solid rgba(255,255,255,.28) }
+
+.hell { background: #fff } .woche { display: grid; grid-template-columns: minmax(0,1fr) minmax(0,1.15fr); gap: 32px 64px; align-items: end } .woche p { margin-top: 20px; font-size: 19px }
+.tage { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(6, minmax(0,1fr)) minmax(0,2.4fr); align-items: end; gap: 6px } .tage li { background: #e9e7e1; border-radius: 6px; padding: 0 0 10px; display: flex; align-items: end; justify-content: center; font-weight: 600; color: #5d5a53 }
+.tage li:nth-child(1) { height: 48px } .tage li:nth-child(2) { height: 66px } .tage li:nth-child(3) { height: 84px } .tage li:nth-child(4) { height: 102px } .tage li:nth-child(5) { height: 120px } .tage li:nth-child(6) { height: 138px } .tage .an { height: 210px; background: var(--gelb); color: var(--tinte); flex-direction: column; justify-content: space-between; align-items: start; padding: 16px 18px } .tage b { font: 400 clamp(44px, 5vw, 72px)/.9 Block, Impact, sans-serif; text-transform: uppercase } .tage span { font-size: 20px }
+.drei { display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap: 28px 48px; margin-top: clamp(48px, 6vw, 84px); padding-top: 32px; border-top: 2px solid var(--tinte) } .drei p { margin-top: 8px }
+
+.schutz { display: grid; grid-template-columns: minmax(0,.8fr) minmax(0,1.2fr); gap: 40px 72px } .schutz dl > div { display: grid; grid-template-columns: 11.5em minmax(0,1fr); gap: 6px 24px; padding: 22px 0; border-top: 1px solid rgba(255,255,255,.2) } .schutz dl > div:first-child { border-top: 0; padding-top: 6px } dt { font-weight: 650; color: var(--gelb) } dd { color: #d8d5ce }
+
+.laden { background: var(--gelb); display: grid; grid-template-columns: minmax(0,1fr) minmax(0,1.1fr); gap: 48px 72px; align-items: start } .laden h2 { font-size: clamp(46px, 6.6vw, 96px); margin-bottom: 30px } #stand p { margin-top: 16px } #stand code { display: block; margin-top: 6px; font: 13px/1.5 Consolas, ui-monospace, monospace; overflow-wrap: anywhere }
+table { width: 100%; border-collapse: collapse; font-size: 16px } caption { text-align: left; font-weight: 650; font-size: 20px; padding-bottom: 12px } th, table td { text-align: left; padding: 13px 12px 13px 0; border-top: 1px solid rgba(20,19,15,.35); vertical-align: top } tbody th { font-weight: 650; width: 9.5em }
+
+footer { background: var(--nacht); color: #cfccc5; padding: 44px var(--innen); display: flex; flex-wrap: wrap; gap: 20px 40px; align-items: center } footer svg { width: 58px; fill: var(--gelb) } footer nav { display: flex; flex-wrap: wrap; gap: 4px 22px; margin-right: auto } footer nav a { padding: 10px 0; text-decoration: none } footer nav a:hover { text-decoration: underline } footer p { flex-basis: 100%; font-size: 15px; color: #a5a39e }
+
+@media (max-width: 860px) {
+  header nav { display: none } header { justify-content: space-between }
+  .held { height: auto } .worte { padding-top: 96px } .worte h1 { font-size: clamp(92px, 30vw, 230px) } .worte p { max-width: 32em; margin: 18px 0 22px }
+  .held picture { position: relative; order: 2; height: 118vw; max-height: 760px; margin-top: -10vw; display: block; clip-path: polygon(0 27%, 100% 0, 100% 100%, 0 100%) } .held { display: flex; flex-direction: column } .held img { left: 0; top: 7%; width: 100%; height: 93%; object-fit: cover; object-position: 50% 0 } .worte { z-index: 1; order: 1 }
+  .spiele div, .woche, .drei, .schutz, .laden { grid-template-columns: minmax(0,1fr) } .spiele ul { margin-top: 18px } .spiele article { min-height: 640px } .spiele p { font-size: 18px }
+}
+@media (max-width: 520px) { .schutz dl > div { grid-template-columns: minmax(0,1fr) } table { font-size: 14.5px } .tage { gap: 4px } .tage .an { padding: 12px } .band { padding-block: 60px } .reiter { gap: 4px } .reiter button { padding: 0 13px } }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto } * { animation: none !important; transition: none !important } }

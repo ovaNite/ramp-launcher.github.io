@@ -1,0 +1,81 @@
+{
+  "stand": "2026-12-25T07:41:30.4748132+01:00",
+  "eintraege": [
+    {
+      "id": "rampe",
+      "version": "0.2.1",
+      "ab": "2026-12-25T06:31:27.9323088+01:00",
+      "punkte": [
+        {
+          "art": "Neu",
+          "text": "Selbst hinzugefügte Spiele bekommen ein eigenes Umschlagbild. Rechtsklick auf das Spiel, dann „Umschlagbild wählen“."
+        }
+      ],
+      "groesse": 4704818,
+      "paketSha": "45A76BC6C9F6A86365B4D7408B0968BC7A0213A3C42909863A0A1E3B0DABCAB0"
+    },
+    {
+      "id": "slideshot",
+      "version": "0.3.2",
+      "ab": "2026-12-25T06:31:27.9323088+01:00",
+      "punkte": [
+        {
+          "art": "Fehler behoben",
+          "text": "Bots drehen sich jetzt dahin, wo sie hinlaufen. Kein Rutschen und Ruckeln mehr, und aus eigenen Bauten schlagen sie sich frei."
+        },
+        {
+          "art": "Fehler behoben",
+          "text": "Editierte Wände und Böden haben saubere Rahmen um jede Öffnung, in Holz, Stein und Metall. Keine Ritzen und halben Balken mehr."
+        },
+        {
+          "art": "Neu",
+          "text": "Rangsystem mit 18 Rängen und eigenem Rang für Battle Royale, ohne Bauen und Reload. Am Rundenende siehst du Prozente, Aufstieg und Abstieg."
+        },
+        {
+          "art": "Neu",
+          "text": "Discord zeigt an, was du spielst: Lobby, Battle Royale oder Reload, Solo bis Squads, Ort, Gruppe, Level und Rang."
+        },
+        {
+          "art": "Fehler behoben",
+          "text": "Haarfarben und Kragen der neuen Figuren stimmen."
+        }
+      ],
+      "groesse": 1511368525,
+      "paketSha": "BAB76F53214F90EA92AC7041D59D0E5A86C5749AF6F200B5BF9CC2ED935CDF4B"
+    },
+    {
+      "id": "slideshot",
+      "version": "0.3.3",
+      "ab": "2026-12-25T07:41:29.2423537+01:00",
+      "punkte": [
+        {
+          "art": "Neu",
+          "text": "SLIDESHOT hat ein eigenes Symbol auf dem Schreibtisch und in der Taskleiste."
+        },
+        {
+          "art": "Besser",
+          "text": "Das Spiel ist kleiner und startet als fertige Fassung ohne Testwerkzeuge."
+        }
+      ],
+      "groesse": 1303338783,
+      "paketSha": "DC75E852790B49B098925E686C898FB4E1FEDC6E9C4B446829FF67A9D127A143"
+    },
+    {
+      "id": "rampe",
+      "version": "0.3.0",
+      "ab": "2026-12-25T07:41:29.2423537+01:00",
+      "punkte": [
+        {
+          "art": "Neu",
+          "text": "RAMPE ist jetzt eine einzige Datei und richtet sich beim ersten Start selbst ein."
+        },
+        {
+          "art": "Besser",
+          "text": "Updates ersetzen den Launcher an Ort und Stelle und starten ihn neu."
+        }
+      ],
+      "groesse": 3076608,
+      "paketSha": "7481E98274FEAB1A46BF8A7CAF74F6C5B6D867215AAF4EC284EA5CCB59DFB2FF"
+    }
+  ]
+}
