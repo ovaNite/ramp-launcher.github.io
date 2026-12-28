@@ -1,6 +1,6 @@
 {
- "version": "0.3.9",
- "adresse": "https://github.com/ovaNite/ramp-launcher.github.io/releases/download/stand-20261228025141/RAMPE-Installer.exe",
+ "version": "0.3.10",
+ "adresse": "https://github.com/ovaNite/ramp-launcher.github.io/releases/download/stand-20261228042444/RAMPE-Installer.exe",
  "groesse": 18597888,
- "sha256": "9eb0622bfb8d50c2c2d586490bd03eaabde9e16c1dea29b3bb9cfd9cf0d40cf3"
+ "sha256": "e3f2337a8323e2124b00c24745b5bf6d15c35a36bed23ddc5e8a45c5677ce1e5"
 }
